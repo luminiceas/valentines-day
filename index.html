@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine's day</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #f0ece1, #faefd9);
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 340px;
+      background: #f7f5f6;
+      border: 3px solid #640000;
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: 0 8px 25px #3c2b2e59;
+      text-align: center;
+      box-sizing: border-box;
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .header-bar {
+      width: 100%;
+      height: 32px;
+      background: #f0ece1;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      padding-left: 12px;
+      margin-bottom: 15px;
+      box-sizing: border-box;
+    }
+
+    .header-bar span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: #640000;
+      margin-right: 6px;
+    }
+
+    h2 {
+      color: #640000;
+      font-size: 17px;
+      margin: 10px 0;
+      text-align: center;
+    }
+
+    p {
+      font-size: 14px;
+      color: #333;
+      line-height: 1.6;
+      margin-top: 10px;
+      text-align: left;
+    }
+
+    #reminderCard p {
+      text-align: justify;
+      text-justify: inter-word;
+      line-height: 1.8;
+    }
+
+    .highlight {
+      color: #640000;
+      font-weight: 600;
+    }
+
+    button {
+      margin-top: 18px;
+      padding: 8px 22px;
+      background-color: #fff0f5;
+      border: 2px solid #640000;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #640000;
+      transform: scale(1.05);
+    }
+
+    #catCard img {
+      width: 170px;
+      max-width: 100%;
+      height: auto;
+      margin: 15px 0;
+      border-radius: 12px;
+    }
+
+    /* 🔹 NUEVO RECUADRO SUPERIOR EN LA CARTA */
+    .letter-photo-box {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 15px;
+    }
+
+    .letter-photo-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .footer {
+      font-size: 12px;
+      margin-top: 18px;
+      color: #8a7070;
+      text-align: center;
+    }
+
+    .heart-line {
+      font-size: 18px;
+      color: #640000;
+      margin: 18px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PRIMERA TARJETA -->
+  <div class="card active" id="catCard">
+    <div class="header-bar">
+      <span></span><span></span><span></span>
+    </div>
+
+    <h2>VALENTINE'S DAY</h2>
+
+    <img src="assets/mylove.jpg" alt="Your name">
+
+    <p style="text-align:center;">
+      to My <span class="highlight">Valentine</span>: 14/02/26
+    </p>
+
+    <button onclick="showReminder()">OK</button>
+
+    <div class="footer">( Made by Hartmann )</div>
+  </div>
+
+  <!-- SEGUNDA TARJETA -->
+  <div class="card" id="reminderCard">
+    <div class="header-bar">
+      <span></span><span></span><span></span>
+    </div>
+
+    <h2>También recuerda que...</h2>
+
+    <!-- 🔹 FOTO NUEVA ARRIBA DEL TEXTO -->
+    <div class="letter-photo-box">
+      <img src="assets/valentine.jpg" alt="Recuerdo especial">
+    </div>
+
+    <p>
+      Te escribo de nuevo en este día especial de febrero porque estoy agradecido
+      con el tiempo y con nuestra elección diaria de permanecer. Mi existencia se
+      ha convergido con la tuya, nuestros corazones funcionan en una misma sintonía
+      que he aprendido de memoria y que a diario escribo por si el traicionero futuro
+      se atreve a intentar arrebatarme aquello que es mío.
+    </p>
+
+    <p>
+      La realidad es que los años nos han tratado con algo de dureza, hemos llorado
+      tantas veces como hemos reído y eso, antes de ser algo que pleaneamos, significó
+      mucho dolor que todavía intentamos curar. Las conversaciones difíciles, los dolores
+      en el pecho, tener la boca seca y la garganta obstruida me ha enseñado una nueva 
+      versión del amor que no significa otra cosa más que seguir intentándolo. Sé que 
+      hemos estado en la cuerda floja muchas veces, pero es precisamente por esos malos
+      ratos que me convenzo a diario que jamás deseo olvidar cómo nuestros corazones hoy
+      (y siempre) parecen anhelar y no conocer otro modo de latir si no es juntos.
+    </p>
+
+    <p>
+      Yo también deseo cumplirles el capricho de bailar juntos eternamente, como lo
+      prometimos; y aunque han sido pocas las oportunidades en las que estos recientes
+      meses me he permitido hablarte de ello, he aprovechado el día para repetírtelo. 
+
+          <p>
+        Serás mi San Valentín todos los febreros que nos siguen, es una nueva promesa,
+        otra que está bañada de eternidad porque sólo así nos sabemos amar.
+      <br><br>
+      <strong>H.
+      </strong>
+    </p>
+
+    <div class="heart-line">❤</div>
+
+    <button onclick="showCat()">Regresar</button>
+
+    <div class="footer">( Made by Hartmann )</div>
+  </div>
+
+  <script>
+    function showReminder() {
+      document.getElementById("catCard").classList.remove("active");
+      document.getElementById("reminderCard").classList.add("active");
+    }
+
+    function showCat() {
+      document.getElementById("reminderCard").classList.remove("active");
+      document.getElementById("catCard").classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
